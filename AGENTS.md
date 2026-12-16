@@ -29,5 +29,3 @@ Read only the relevant sections of [`.agents/guides/frontend-conventions.md`](.a
 ## Repository skills
 
 Read the selected `.agents/skills/*/SKILL.md` before using a skill. Apply review skills only when review is the task; do not invoke them for ordinary implementation or use them to make fixes unless the user separately asks.
-
-- Use `commit-ja` only when the user explicitly invokes `$commit-ja` or `/commit-ja`. It proposes Japanese Conventional Commit text from staged changes without changing files, the index, or Git history.
