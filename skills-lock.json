@@ -1,12 +1,6 @@
 {
   "version": 1,
   "skills": {
-    "commit-ja": {
-      "source": "imkohenauser/skills",
-      "sourceType": "github",
-      "skillPath": "skills/commit-ja/SKILL.md",
-      "computedHash": "8a85d31c01a74cd5f83c7cf0e5fe4620a9a02e62ca25ab6daea8d23ff9873ad3"
-    },
     "review-accessibility": {
       "source": "imkohenauser/skills",
       "sourceType": "github",
